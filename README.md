@@ -24,7 +24,7 @@ operators for preprocessing:
 3) ***Stemming:*** Apply stemming to reduce words to their root forms. You can use operators like "Stem (Porter)"
 for this purpose.
 
-
+ 
 ### Output:
 
 <img width="1137" height="451" alt="image" src="https://github.com/user-attachments/assets/1552ec33-b80d-4bbe-b885-c01731f0113f" />
